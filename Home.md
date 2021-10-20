@@ -7,7 +7,7 @@ Welcome to the Jakes-repositry wiki!
 
 [Watch this Video on How to Create Your Wiki Pages](https://youtu.be/pGLc8avz4e8)
 
-## Course: {Student Course}
+## Course: {Bsc Cyber security}
 A paragraph of your interests in computing and why you enrolled in your course
 
 ## CO452 Lesson : {Fri 13:00 Derek}
